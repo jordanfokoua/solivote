@@ -15,7 +15,7 @@
     "react-router-dom": "^5.1.2",
     "react-scripts": "^3.4.1",
     "typeface-roboto": "0.0.75",
-    "web3": "^1.2.4"
+    "web3": "^4.16.0"
   },
   "scripts": {
     "start": "react-scripts start",
